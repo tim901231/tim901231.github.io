@@ -12,7 +12,12 @@ const hasProjects = siteConfig.projects && siteConfig.projects.length > 0;
           <li>
             <h3 class="text-[17px] font-semibold text-gray-900 leading-snug">{project.name}</h3>
             {project.venue && <p class="mt-0.5 text-sm italic text-gray-500">{project.venue}</p>}
-            <p class="mt-1.5 text-[16px] text-gray-600 leading-relaxed">{project.description}</p>
+            {project.description && <p class="mt-1.5 text-[16px] text-gray-600 leading-relaxed">{project.description}</p>}
+            {project.bullets?.length > 0 && (
+              <ul class="mt-1.5 list-disc pl-5 space-y-1 text-[16px] text-gray-600 leading-relaxed marker:text-gray-400">
+                {project.bullets.map((b) => <li>{b}</li>)}
+              </ul>
+            )}
             <div class="mt-2.5 flex flex-wrap items-center gap-2">
               {project.links?.map((l) => (
                 <a
