@@ -1,0 +1,20 @@
+---
+import { siteConfig } from "../config";
+import Section from "./Section.astro";
+const hasNews = siteConfig.news && siteConfig.news.length > 0;
+---
+
+{
+  hasNews && (
+    <Section id="news" title="News">
+      <ul class="space-y-3">
+        {siteConfig.news.map((item) => (
+          <li class="grid grid-cols-[84px_1fr] gap-4 text-[16px]">
+            <span class="text-gray-500 tabular-nums whitespace-nowrap">{item.date}</span>
+            <span class="text-gray-700">{item.text}</span>
+          </li>
+        ))}
+      </ul>
+    </Section>
+  )
+}
