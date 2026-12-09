@@ -11,6 +11,7 @@ const hasProjects = siteConfig.projects && siteConfig.projects.length > 0;
         {siteConfig.projects.map((project) => (
           <li>
             <h3 class="text-[17px] font-semibold text-gray-900 leading-snug">{project.name}</h3>
+            {project.venue && <p class="mt-0.5 text-sm italic text-gray-500">{project.venue}</p>}
             <p class="mt-1.5 text-[16px] text-gray-600 leading-relaxed">{project.description}</p>
             <div class="mt-2.5 flex flex-wrap items-center gap-2">
               {project.links?.map((l) => (

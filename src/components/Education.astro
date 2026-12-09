@@ -14,7 +14,10 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               <h3 class="text-[17px] font-semibold text-gray-900">{edu.school}</h3>
               <span class="text-sm text-gray-500 whitespace-nowrap">{edu.dateRange}</span>
             </div>
-            <p class="text-[16px] italic text-gray-700">{edu.degree}</p>
+            <p class="text-[16px] text-gray-700">
+              <span class="italic">{edu.degree}</span>
+              {edu.location && <span class="text-gray-500"> · {edu.location}</span>}
+            </p>
             <ul class="mt-2 list-disc pl-5 space-y-1 text-[16px] text-gray-600 marker:text-gray-400">
               {edu.achievements.map((a) => <li>{a}</li>)}
             </ul>

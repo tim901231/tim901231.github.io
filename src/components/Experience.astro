@@ -18,7 +18,10 @@ const hasExperience = siteConfig.experience && siteConfig.experience.length > 0;
               <h3 class="text-[17px] font-semibold text-gray-900">{exp.title}</h3>
               <span class="text-sm text-gray-500 whitespace-nowrap">{exp.dateRange}</span>
             </div>
-            <p class="text-[16px]" style={`color: ${siteConfig.accentColor}`}>{exp.company}</p>
+            <p class="text-[16px]">
+              <span style={`color: ${siteConfig.accentColor}`}>{exp.company}</span>
+              {exp.location && <span class="text-gray-500"> · {exp.location}</span>}
+            </p>
             <ul class="mt-2 list-disc pl-5 space-y-1 text-[16px] text-gray-600 marker:text-gray-400">
               {exp.bullets.map((b) => <li>{b}</li>)}
             </ul>
