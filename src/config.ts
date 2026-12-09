@@ -17,6 +17,7 @@ export const siteConfig = {
   aboutMe:
     "I’m 蔡仲廷, a Master of Science student in Computer Vision at Carnegie Mellon University. I work on 3D vision, physics-based rendering and generative models, and have interned at Google (Silicon Imaging and Vision Algorithm Team) and the IBM Thomas J. Watson Research Center. I received my B.S. in Electrical Engineering from National Taiwan University, where I did research in the Vision and Learning Lab and co-authored a paper at ECCV 2024. I also have a background in RTL design, electronic design automation (EDA) and quantum computing.",
   news: [
+    { date: "2026", text: "Paper on DNN quantization for vehicular edge computing published in IEEE Embedded Systems Letters." },
     { date: "Jun 2026", text: "Joined Google as a Silicon Engineer Intern on the Silicon Imaging and Vision Algorithm Team." },
     { date: "Jan 2026", text: "Started my MSCV capstone project, a computer vision digital twin for an insect bioreactor." },
     { date: "2025", text: "PCB global placement paper accepted at DAC 2025." },
@@ -97,6 +98,14 @@ export const siteConfig = {
         "Evaluated PCB routing performance by integrating the lab’s algorithm with the commercial tool Allegro and adapting it to the open-source tool KiCad for routing feasibility testing.",
       links: [{ label: "Paper", url: "https://ieeexplore.ieee.org/document/11133056" }],
       skills: ["PCB Placement", "Routing", "C++"],
+    },
+    {
+      name: "A Quantization Strategy for Communication-Efficient DNN Inference in Vehicular Edge Computing",
+      venue: "IEEE Embedded Systems Letters 2026 · 2nd author",
+      description:
+        "A design-time deep reinforcement learning strategy for DNN quantization in vehicular edge computing that adapts to changing communication and computing conditions at runtime while meeting accuracy-drop constraints, saving up to 21% latency and 44% channel occupancy versus greedy strategies in a two-vehicle setting.",
+      links: [{ label: "Paper", url: "https://ieeexplore.ieee.org/abstract/document/11655880" }],
+      skills: ["Deep Reinforcement Learning", "DNN Quantization", "Edge Computing"],
     },
     {
       name: "Visual Query 2D Localization",
