@@ -107,27 +107,6 @@ export const siteConfig = {
       links: [{ label: "Paper", url: "https://ieeexplore.ieee.org/abstract/document/11655880" }],
       skills: ["Deep Reinforcement Learning", "DNN Quantization", "Edge Computing"],
     },
-    {
-      name: "Visual Query 2D Localization",
-      venue: "National Taiwan University · Nov 2023 – Dec 2023",
-      bullets: [
-        "Added a super-resolution module and an IoU-based loss to a trained network to better detect tiny objects",
-        "Incorporated textual information with CLIP, improving stAP25 by 0.6%",
-      ],
-      links: [],
-      skills: ["Object Localization", "Super-Resolution", "CLIP"],
-    },
-    {
-      name: "3D Reconstruction from Road Marker Feature Points",
-      venue: "National Taiwan University · May 2023 – Jun 2023",
-      bullets: [
-        "Built a car localization system from LiDAR point clouds and camera data",
-        "Handled shadowed and overexposed regions in HSV space to extract road markers reliably",
-        "Applied the pinhole camera model with point cloud matching, improving the localization score by 23% through adaptive frame-to-frame data merging",
-      ],
-      links: [],
-      skills: ["LiDAR", "Localization", "Point Cloud Registration"],
-    },
   ],
   experience: [
     {
