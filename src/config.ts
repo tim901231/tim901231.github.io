@@ -7,9 +7,9 @@ export const siteConfig = {
   accentColor: "#1f3a5f",
   // Put a square headshot in /public (e.g. public/profile.jpg) and set its file name here.
   // Leave empty to show your initials instead.
-  photo: "",
+  photo: "profile.jpg",
   social: {
-    email: "chungtit@andrew.cmu.edu",
+    email: "ct.tim.tsai@gmail.com",
     linkedin: "https://www.linkedin.com/in/chungtingt/",
     resume: "https://drive.google.com/file/d/1rnQVSARjmtMx63pRnFFrEJozABC0A9bs/view?usp=sharing",
     github: "https://github.com/tim901231",
