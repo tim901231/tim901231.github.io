@@ -147,7 +147,8 @@ export const siteConfig = {
       achievements: [
         "GPA: 4.18/4.3",
         "Honors: Fu Bell Scholarship, Dean’s List (2 semesters)",
-        "Selected coursework: Deep Learning for Computer Vision, Reinforcement Learning, Quantum Computation and Quantum Information Program",
+        "Certificate: Quantum Computation and Information Program",
+        "Selected coursework: Deep Learning for Computer Vision, Reinforcement Learning",
       ],
     },
   ],
