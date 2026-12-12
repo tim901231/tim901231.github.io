@@ -56,7 +56,8 @@ When modifying components:
 
 The `src/config.ts` exports a `siteConfig` object with these sections:
 - Basic info: name, title, affiliation, location, description, accentColor, photo (file name in `public/`, empty shows initials)
-- Social links: email, linkedin, resume, github (all optional)
+- Social links: email, linkedin, resume (file in `public/`, e.g. `resume.pdf`, or a full URL), github (all optional)
+- Link-preview (Open Graph / Twitter) tags in `index.astro` use `description` and `photo`
 - news: array of {date, text}
 - aboutMe: string
 - skills: string[]

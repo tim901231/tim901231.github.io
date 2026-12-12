@@ -8,12 +8,17 @@ import Education from "../components/Education.astro";
 import Footer from "../components/Footer.astro";
 import { siteConfig } from "../config";
 import "../styles/global.css";
+
+const pageTitle = `${siteConfig.name} · ${siteConfig.affiliation ?? siteConfig.title}`;
+const pageUrl = new URL(import.meta.env.BASE_URL, Astro.site).href;
+const imageUrl = siteConfig.photo ? new URL(siteConfig.photo, pageUrl).href : undefined;
 ---
 
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href={`${import.meta.env.BASE_URL.replace(/\/$/, "")}/favicon.svg`} />
+    <link rel="apple-touch-icon" href={imageUrl ?? "/favicon.svg"} />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
     <meta name="description" content={siteConfig.description} />
@@ -23,7 +28,21 @@ import "../styles/global.css";
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap"
       rel="stylesheet"
     />
-    <title>{siteConfig.name} · {siteConfig.affiliation ?? siteConfig.title}</title>
+    <title>{pageTitle}</title>
+    <link rel="canonical" href={pageUrl} />
+    <meta name="author" content={siteConfig.name} />
+    <!-- Link previews (LinkedIn, Slack, iMessage, X, etc.) -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content={siteConfig.name} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={siteConfig.description} />
+    <meta property="og:url" content={pageUrl} />
+    {imageUrl && <meta property="og:image" content={imageUrl} />}
+    {imageUrl && <meta property="og:image:alt" content={`Photo of ${siteConfig.name}`} />}
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={siteConfig.description} />
+    {imageUrl && <meta name="twitter:image" content={imageUrl} />}
   </head>
   <body class="bg-white text-gray-900">
     <Sidebar />

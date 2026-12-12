@@ -3,7 +3,8 @@ export const siteConfig = {
   title: "M.S. in Computer Vision",
   affiliation: "Carnegie Mellon University",
   location: "Pittsburgh, PA",
-  description: "Portfolio website of Chung-Ting Tsai",
+  description:
+    "Chung-Ting Tsai: M.S. in Computer Vision at Carnegie Mellon University. Research and projects in 3D vision, physics-based rendering and generative models; previously at Google and IBM Research.",
   accentColor: "#1f3a5f",
   // Put a square headshot in /public (e.g. public/profile.jpg) and set its file name here.
   // Leave empty to show your initials instead.
@@ -11,7 +12,7 @@ export const siteConfig = {
   social: {
     email: "ct.tim.tsai@gmail.com",
     linkedin: "https://www.linkedin.com/in/chungtingt/",
-    resume: "https://drive.google.com/file/d/1rnQVSARjmtMx63pRnFFrEJozABC0A9bs/view?usp=sharing",
+    resume: "resume.pdf", // file in /public, or a full URL
     github: "https://github.com/tim901231",
   },
   aboutMe:

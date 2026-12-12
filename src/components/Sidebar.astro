@@ -41,9 +41,11 @@ const icons = {
 };
 
 const s = siteConfig.social;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const asset = (url: string) => (/^(https?:|mailto:)/.test(url) ? url : `${base}/${url.replace(/^\//, "")}`);
 const links = [
   s?.email && { icon: icons.email, label: s.email, href: `mailto:${s.email}` },
-  s?.resume && { icon: icons.resume, label: "Résumé / CV", href: s.resume },
+  s?.resume && { icon: icons.resume, label: "Résumé / CV", href: asset(s.resume) },
   s?.linkedin && { icon: icons.linkedin, label: "LinkedIn", href: s.linkedin },
   s?.github && { icon: icons.github, label: "GitHub", href: s.github },
 ].filter(Boolean) as { icon: string[]; label: string; href: string }[];
